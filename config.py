@@ -48,7 +48,7 @@ COOLDOWN_SECONDS = 1.5          # Delay between consecutive actions
 MODE_SWITCH_HOLD_SEC = 3.0      # Hold open-palm this long to switch mode
 
 # ─── Serial / Arduino ────────────────────────────────────────────────────────
-SERIAL_PORT = "COM3"            # Change to match your system
+SERIAL_PORT = "COM9"            # Auto-detected Arduino Port
 SERIAL_BAUD = 9600
 SERIAL_TIMEOUT = 1              # seconds
 
